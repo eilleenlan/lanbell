@@ -2,7 +2,7 @@ import {writingNote, supplementalExams, supplementalCalendarNote} from './advanc
 import {lifeTechnologyEvent,grade8WeeklyEvents,grade7WeeklyEvents} from './junior-other-exams.js?v=20261027-biology';
 import {junior114SecondEvents} from './junior-114-2.js?v=20261106-trip-note';
 const biology = supplementalExams.find(exam => exam.grade === '9');
-export const updatedAt = '2026年11月6日';
+export const updatedAt = '2026年12月10日';
 
 // 115學年度第一學期國中部活動日期；民國115/116年轉為西元2026/2027年。
 // grades: 7=國七、8=國八、9=國九；空陣列代表國中部全體。
@@ -36,9 +36,10 @@ export const events = [
   { start:'2026-11-16', end:'2026-11-20', category:'健康', grades:[], title:'視力健檢複健及矯治回條' },
   { start:'2026-12-04', category:'行政', grades:[], title:'11月學生出缺勤資料核對' },
   { start:'2026-12-07', end:'2026-12-11', category:'編班', grades:[], title:'國內班轉國際班報名' },
-  { start:'2026-12-10', category:'一般家長', grades:[9], title:'國九直升課程說明會', tentative:true },
+  { start:'2026-12-10', category:'一般家長', grades:[9], title:'國九直升班課程說明會', collapsibleNote:true, note:'第一階段｜18:30～19:40\n活動：總體課程說明、資深教師經驗談\n地點：大禮堂\n\n第二階段｜19:50～20:50\n活動：班級親師時間\n地點：指定教室（依校方通知）', source:'使用者提供115上學期活動資訊精修v1.1確認文字', checkedAt:'2026-12-09' },
   { start:'2026-12-14', end:'2026-12-26', category:'夜間課程/夜自習', grades:[], title:'新學期混班夜自習申請' },
-  { start:'2026-12-18', category:'活動', grades:[7,8], pendingGrades:[9], searchAliases:['耶晚','耶誕晚會'], title:'耶誕晚會', note:'彩排：12/11、12/16；國九是否可參加待確認，請依學校公告或向班導確認。' },
+  { start:'2026-12-15', category:'活動', grades:[9], title:'國九畢業班團體照', collapsibleNote:true, note:'時段：上午\n\n拍照種類\n• 畢業班團體照（靜態）\n• 畢業班導個人照\n• 畢業班班長＋長官\n• 畢業班班導＋長官\n• 長官個人照\n\n學生服裝規定\n• 冬季制服＋背心。\n• 女生一律著裙裝＋藍色長襪。\n• 襯衫第一個釦子（領釦）一律扣上。\n\n集合提醒\n依班級通知時間集合。', source:'使用者提供115上學期活動資訊精修v1.1確認文字', checkedAt:'2026-12-09' },
+  { start:'2026-12-18', category:'活動', grades:[7,8,9], gradeLabel:'國七、國八參加；國九不參加（作息提醒）', searchAliases:['耶晚','耶誕晚會'], title:'耶誕晚會', note:'彩排：12/11、12/16。國九不參加耶誕晚會。\n\n國九作息提醒\n12/18（五）因應學校舉行耶晚，九年級夜自習暫停一次，於17:30放學。', source:'使用者確認12/18國九不參加耶誕晚會、夜自習暫停及放學時間', checkedAt:'2026-12-09' },
   { start:'2026-12-21', end:'2026-12-24', category:'行政', grades:[9], title:'國九證件照拍攝', note:'正式日期依學校公告；當週活動', tentative:true },
   { start:'2027-01-04', end:'2027-01-08', category:'夜間課程/夜自習', grades:[], pendingGrades:[9], pendingLabel:'國九適用與否待確認', title:'國九夜間課程暫停', note:'段考期間\n夜間課程指數培班、英培班等培訓課程，與夜自習不同。\n國九是否仍有夜間課程待確認；此行程是否適用國九，請依學校公告或向班導確認。' },
   { start:'2027-01-04', end:'2027-01-08', category:'行政', grades:[], title:'115-1學期學生出缺勤資料核對' },
@@ -102,7 +103,20 @@ export const events = [
     category:'考試-模擬考',
     grades:[9],
     title:'國九第一次模擬考',
-    note:'9/16（三）20:00 放榜，可使用學校公告之帳號密碼上網查詢成績。',
+    collapsibleNote:true,
+    note:'已確認的歷史提醒\n• 考試首日請先用早餐。\n• 各節考試不得提前繳卷離開教室。\n• 寫作測驗使用黑色原子筆，其他測驗攜帶 2B 鉛筆。\n• 9/8（二）夜自習正常。\n• 9/9（三）下午正常上課，17:30 放學，暫停夜自習。\n• 9/16（三）20:00 放榜，可依校方公告方式查詢成績。',
+    source:'使用者提供115上學期活動資訊精修v1.1確認歷史提醒',
+    checkedAt:'2026-12-09',
+    // 本次授權只顯示相對節次與時長；原時刻表保留，不由此欄輸出。
+    mockTable:[
+      {date:'9/8（二）',period:'上午第一節',duration:70,subject:'社會'},
+      {date:'9/8（二）',period:'上午第二節',duration:80,subject:'數學'},
+      {date:'9/8（二）',period:'下午第一節',duration:70,subject:'國文'},
+      {date:'9/8（二）',period:'下午第二節',duration:50,subject:'寫作測驗'},
+      {date:'9/9（三）',period:'上午第一節',duration:70,subject:'自然'},
+      {date:'9/9（三）',period:'上午第二節（閱讀）',duration:60,subject:'英語閱讀'},
+      {date:'9/9（三）',period:'上午第二節（聽力）',duration:25,subject:'英語聽力'},
+    ],
     schedule:[
       { date:'9/8（二）', time:'08:50–10:00', subject:'社會科' },
       { date:'9/8（二）', time:'10:35–11:55', subject:'數學科' },
@@ -120,16 +134,17 @@ export const events = [
       ['自然','七年級生物上冊、八年級理化上冊'],
       ['社會','第 1～2 冊'],
     ],
-    reminders:[
-      '考試首日請先用早餐。',
-      '各節考試不得提前繳卷離開教室。',
-      '寫作測驗請使用黑色原子筆；其他測驗請攜帶 2B 鉛筆。',
-      '9/8（二）夜自習正常。',
-      '9/9（三）下午正常上課，17：30放學，暫停夜自習。',
-      '若模考只有單天，則該天暫停夜自習。',
-    ],
   },
-  { start:'2026-12-23', end:'2026-12-24', category:'考試-模擬考', grades:[9], title:'國九第二次模擬考' },
+  { start:'2026-12-23', end:'2026-12-24', category:'考試-模擬考', grades:[9], title:'國九第二次模擬考', collapsibleNote:true,
+    mockTable:[
+      {date:'12/23（三）',period:'上午第一節',duration:70,subject:'社會',scope:'第 1～4 冊'},
+      {date:'12/23（三）',period:'上午第二節',duration:80,subject:'數學',scope:'第 1～4 冊'},
+      {date:'12/23（三）',period:'下午第一節',duration:70,subject:'國文',scope:'第 1～4 冊'},
+      {date:'12/23（三）',period:'下午第二節',duration:50,subject:'寫作測驗',scope:'引導式寫作'},
+      {date:'12/24（四）',period:'上午第一節',duration:70,subject:'自然',scope:'第 1～4 冊'},
+      {date:'12/24（四）',period:'上午第二節',duration:95,subject:'英語（閱讀與聽力）',scope:'第 1～4 冊'},
+    ],
+    note:'重要提醒\n• 各節考試不得提前繳卷離開教室。\n• 寫作測驗使用黑色原子筆，其他測驗攜帶 2B 鉛筆。\n• 12/23（三）夜自習正常。\n• 12/24（四）下午正常上課，17:30 放學，暫停夜自習。\n• 預計1.5~2週後放榜，屆時可依校方公告方式查詢成績。', source:'使用者提供115上學期活動資訊精修v1.1、表格呈現指示及模二五項提醒修正；僅本筆授權顯示節次、時長與範圍', checkedAt:'2026-12-10' },
   // 段考與提前考科
   { start:'2026-10-13', end:'2026-10-14', category:'考試-段考', grades:[], title:'段考一' },
   lifeTechnologyEvent,

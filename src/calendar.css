@@ -15,6 +15,11 @@
 .timeline article.focused-event{position:relative;z-index:1;outline:3px solid var(--gold);outline-offset:-3px;background:#fff7ec;animation:focus-event 1.6s ease both}@keyframes focus-event{0%,100%{box-shadow:none}35%{box-shadow:0 0 0 8px rgba(183,121,67,.2)}}
 @media(max-width:600px){.event-details-body{padding:14px}.event-details th,.event-details td{padding:8px}.event-details table{font-size:12px}}
 .event-note{white-space:pre-line}
+.mock-details table{table-layout:fixed;font-size:15px;line-height:1.6}
+.mock-details th,.mock-details td{overflow-wrap:anywhere;white-space:normal}
+.mock-details th:nth-child(1){width:22%}.mock-details th:nth-child(2){width:29%}.mock-details th:nth-child(3){width:19%}.mock-details th:nth-child(4){width:30%}
+.mock-details .mock-nowrap{white-space:nowrap}
+@media(max-width:600px){.mock-details .event-details-body{padding:8px}.mock-details table{font-size:14px}.mock-details th,.mock-details td{padding:7px 4px}}
 
 .select-filters{flex-wrap:wrap}
 
