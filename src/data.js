@@ -2,7 +2,7 @@ import {writingNote, supplementalExams, supplementalCalendarNote} from './advanc
 import {lifeTechnologyEvent,grade8WeeklyEvents,grade7WeeklyEvents} from './junior-other-exams.js?v=20261027-biology';
 import {junior114SecondEvents} from './junior-114-2.js?v=20261106-trip-note';
 const biology = supplementalExams.find(exam => exam.grade === '9');
-export const updatedAt = '2026年12月10日';
+export const updatedAt = '2026年12月17日';
 
 // 115學年度第一學期國中部活動日期；民國115/116年轉為西元2026/2027年。
 // grades: 7=國七、8=國八、9=國九；空陣列代表國中部全體。
@@ -40,7 +40,12 @@ export const events = [
   { start:'2026-12-14', end:'2026-12-26', category:'夜間課程/夜自習', grades:[], title:'新學期混班夜自習申請' },
   { start:'2026-12-15', category:'活動', grades:[9], title:'國九畢業班團體照', collapsibleNote:true, note:'時段：上午\n\n拍照種類\n• 畢業班團體照（靜態）\n• 畢業班導個人照\n• 畢業班班長＋長官\n• 畢業班班導＋長官\n• 長官個人照\n\n學生服裝規定\n• 冬季制服＋背心。\n• 女生一律著裙裝＋藍色長襪。\n• 襯衫第一個釦子（領釦）一律扣上。\n\n集合提醒\n依班級通知時間集合。', source:'使用者提供115上學期活動資訊精修v1.1確認文字', checkedAt:'2026-12-09' },
   { start:'2026-12-18', category:'活動', grades:[7,8,9], gradeLabel:'國七、國八參加；國九不參加（作息提醒）', searchAliases:['耶晚','耶誕晚會'], title:'耶誕晚會', note:'彩排：12/11、12/16。國九不參加耶誕晚會。\n\n國九作息提醒\n12/18（五）因應學校舉行耶晚，九年級夜自習暫停一次，於17:30放學。', source:'使用者確認12/18國九不參加耶誕晚會、夜自習暫停及放學時間', checkedAt:'2026-12-09' },
-  { start:'2026-12-21', end:'2026-12-24', category:'行政', grades:[9], title:'國九證件照拍攝', note:'正式日期依學校公告；當週活動', tentative:true },
+  {
+    start:'2026-12-28', end:'2026-12-29', category:'活動', grades:[9],
+    title:'國九畢業證件照拍攝', searchAliases:['國九證件照拍攝'], collapsibleNote:true,
+    note:'時間：依各班指定時段安排\n拍攝地點：校內指定地點\n\n拍攝說明\n因應畢業證件照及大型考試報名電子檔案需求，安排國九學生拍攝證件照。\n\n服裝與儀容規定\n• 一律穿著制服加背心（男生也須穿著）。\n• 頭髮應整齊簡單，瀏海不得遮住眉毛及眼睛。\n• 拍照時須露出耳朵。\n• 不得配戴有色鏡片眼鏡。\n\n費用與補拍提醒\n• 費用由班級統一收取，依校方通知辦理。\n• 請盡量避免於拍攝當日請假。\n• 若請假，須自行至校外補拍並繳交電子檔。',
+    source:'家長提供國九畢業證件照拍攝通知文字', checkedAt:'2026-12-17',
+  },
   { start:'2027-01-04', end:'2027-01-08', category:'夜間課程/夜自習', grades:[], pendingGrades:[9], pendingLabel:'國九適用與否待確認', title:'國九夜間課程暫停', note:'段考期間\n夜間課程指數培班、英培班等培訓課程，與夜自習不同。\n國九是否仍有夜間課程待確認；此行程是否適用國九，請依學校公告或向班導確認。' },
   { start:'2027-01-04', end:'2027-01-08', category:'行政', grades:[], title:'115-1學期學生出缺勤資料核對' },
   { start:'2027-01-11', end:'2027-01-19', category:'夜間課程/夜自習', grades:[7,8], pendingGrades:[9], pendingLabel:'國九適用與否待確認', title:'夜間課程暫停', note:'段考期間\n夜間課程指數培班、英培班等培訓課程，與夜自習不同。\n國九是否仍有夜間課程待確認；此行程是否適用國九，請依學校公告或向班導確認。' },
